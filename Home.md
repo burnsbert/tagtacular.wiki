@@ -15,7 +15,6 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 | configAddOnSwitch              | true                               | If true  on switching from edit to view mode we attempt to add a tag if there is text in the input. |
 | configAddButtonText            | 'Add'                              | The text to be displayed in the add button |
 | configAllowedToEdit            | true                               | If false, we enforce view mode and prevent switching to edit mode (and hide the switch to edit mode botton) |
-| configAllowedToDefineNewTag    | true                               | NOT YET IMPLEMENTED - false will restrict the user from adding arbitrary tags not yet in the system tags list |
 | configAutocomplete             | true                               | does the tag input have an autocomplete? |
 | configAutocompletePrune        | true                               | true signifies autocomplete should only show you system tags not yet on the entity, false means show all tags in autocomplete |
 | configCaseInsensitive          | true                               | are tags case insensitive for the purposes of checking for a dupe and sorting? |
@@ -32,7 +31,9 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 | configTagSeperator             | ''                                 | separator text in betweeen |
 | dataEntityTags                 | []                                 | initial tags on the current entity |
 | dataSystemTags                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
+| getAddButtonHtml                  | defaultGetAddButtonHtml               | callback for returning html string for add button |
 | getLayoutHtml                  | defaultGetLayoutHtml               | callback for returning html string for initial layout |
+| getSwitchButtonHtml                  | defaultGetSwitchButtonHtml               | callback for returning html string for switch button |
 | getTagHtml                     | defaultGetTagHtml                  | callback for returning html string for a tag. gets passed tag, mode ('edit' or 'view'), and settings object in that order |
 | flashFailure                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. |
 | flashWarning                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
