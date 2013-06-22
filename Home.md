@@ -10,38 +10,39 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 
 | Setting                        | Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
-| configAddOnSwitch             | true,                              | If true, on switching from edit to view mode we attempt to add a tag if there is text in the input. |
-| configAddButtonText           | 'Add',                             |                |
-| configAllowedToEdit           | true,                              |                |
-| configAllowedToDefineNewTag   | true,                              |                |
-| configAutocomplete            | true,                              |                |
-| configAutocompletePrune       | true,                              |                |
-| configCaseInsensitive         | true,                              |                |
-| configDeleteSymbol            | 'X',                               |                |
-| configDelimiters              | [13,44],                           |                |
-| configMinimumTagLength        | 1,                                 |                |
-| configMaximumTagLength        | 32,                                |                |
-| configShowAddButton           | true,                              |                |
-| configShowSwitchButton        | true,                              |                |
-| configSortTags                | true,                              |                |
-| configStartingMode            | 'edit',                            |                |
-| configSwitchButtonTextInEdit  | 'Done',                            |                |
-| configSwitchButtonTextInView  | 'Edit',                            |                |
-| configTagSeperator            | '',                                |                |
-| dataEntityTags                | [],                                |                |
-| dataSystemTags                | [],                                |                |
-| commitAddTag                  | doNothing,                         |                |
-| commitRemoveTag               | doNothing,                         |                |
-| getLayoutHtml                 | defaultGetLayoutHtml,              |                |
-| getTagHtml                    | defaultGetTagHtml,                 |                |
-| flashFailure                  | defaultFlashFailure,               |                |
-| flashWarning                  | defaultFlashWarning,               |                |
-| flashSuccess                  | doNothing,                         |                |
-| messageAddTagSuccess          | 'tag added',                       |                |
-| messageAddTagAlreadyExists    | 'tag is already assigned',         |                |
-| messageRemoveTagSuccess       | 'tag removed',                     |                |
-| postDrawEditTray              | doNothing,                         |                |
-| postDrawTagList               | doNothing,                         |                |
-| postSwitchLayout              | doNothing,                         |                |
-| sort                          | caseInsensitiveSort,               |                |
-| validate                      | defaultValidate,                   |                |
+| configAddOnSwitch              | true                               | If true  on switching from edit to view mode we attempt to add a tag if there is text in the input. |
+| configAddButtonText            | 'Add'                              |                |
+| configAllowedToEdit            | true                               |                |
+| configAllowedToDefineNewTag    | true                               |                |
+| configAutocomplete             | true                               |                |
+| configAutocompletePrune        | true                               |                |
+| configCaseInsensitive          | true                               |                |
+| configDeleteSymbol             | 'X'                                |                |
+| configDelimiters               | [13 44]                            |                |
+| configMinimumTagLength         | 1                                  |                |
+| configMaximumTagLength         | 32                                 |                |
+| configShowAddButton            | true                               |                |
+| configShowSwitchButton         | true                               |                |
+| configSortTags                 | true                               |                |
+| configStartingMode             | 'edit'                             |                |
+| configSwitchButtonTextInEdit   | 'Done'                             |                |
+| configSwitchButtonTextInView   | 'Edit'                             |                |
+| configTagSeperator             | ''                                 |                |
+| dataEntityTags                 | []                                 |                |
+| dataSystemTags                 | []                                 |                |
+| commitAddTag                   | doNothing                          |                |
+| commitRemoveTag                | doNothing                          |                |
+| getLayoutHtml                  | defaultGetLayoutHtml               |                |
+| getTagHtml                     | defaultGetTagHtml                  |                |
+| flashFailure                   | defaultFlashFailure                |                |
+| flashWarning                   | defaultFlashWarning                |                |
+| flashSuccess                   | doNothing                          |                |
+| messageAddTagSuccess           | 'tag added'                        |                |
+| messageAddTagAlreadyExists     | 'tag is already assigned'          |                |
+| messageRemoveTagSuccess        | 'tag removed'                      |                |
+| postDrawEditTray               | doNothing                          |                |
+| postDrawTagList                | doNothing                          |                |
+| postSwitchLayout               | doNothing                          |                |
+| sort                           | caseInsensitiveSort                |                |
+| validate                       | defaultValidate                    |                |
+ 
