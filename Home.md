@@ -66,3 +66,16 @@ For non-standard implementation flexibility. Avoid using these if they aren't ne
 | postDrawEditTray               | doNothing                          | callback that gets called after the edit tray is rendered, gets passed mode ('edit' or 'view') |
 | postDrawTagList                | doNothing                          | callback that gets called after the tag list is rendered, gets passed mode ('edit' or 'view') |
 | postSwitchLayout               | doNothing                          | callback that gets called after the the mode is switched, gets passed new mode ('edit' or 'view') |
+
+## Using Hooks ##
+
+After you initialize and display a tagtacular object with code like this: var myobj = $('#mytag").tagtacular(<options>);, the following functions are available on that tagtacular object.
+
+| Hook                        | Description    |
+| ------------------------------ | -------------- |
+| myobj.addTag(tagname) | Attempt to add tag with string tagname to the list of tags on the current entity |
+| myobj.getEntityTags() | Returns an array of strings: the list of tags on the entity |
+| myobj.getRemainingTags() | Returns an array of strings: the list of tags that are not currently assigned to the entity |
+| myobj.getSystemTags | Returns an array of strings: the list of all the tags that we know about, whether ot not they are assigned to the entity. |
+| myobj.removeTag(tagname) | removes the tag named tagname from the entity |
+| myobj.tagtacular(settings) | initialize or reinitialize tagtacular object, not recommended to run after the first time |
