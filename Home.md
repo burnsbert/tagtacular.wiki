@@ -1,3 +1,5 @@
+About Tagtacular
+
 Tagtacular.js is an open source tag management library released under the Mozilla Public License, Version 2.0. The goals of this project are:
 
 1. very easy to setup with default behavior
