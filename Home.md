@@ -8,7 +8,10 @@ Tagtacular.js is an open source tag management library released under the Mozill
 
 ## Basic Concepts ##
 
-The 'entity' is the thing are adding tags to and removing tags from. Each instance of tagtacular is working with one entity, either implied or specified by settings.entityId.
+1. The 'entity' is the thing are adding tags to and removing tags from. Each instance of tagtacular is working with one entity, either implied or specified by settings.entityId.
+2. A tag is just a string, no metadata of any sort.
+3. The entity tags list is the list of tags attached to the entity. This will be empty on initialization unless you provide a list in the settings object using settings.dataEntityList.
+4. The system tags list is the list of tags that we know about, whether or not they are attached to the entity. This will also be empty on initialization unless you provide a list in the settings object using settings.dataSystemList.
 
 ## Instantiate a Tagtacular Instance ##
 
