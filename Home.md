@@ -23,21 +23,21 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 | configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
-| configShowAddButton            | true                               |                |
-| configShowSwitchButton         | true                               |                |
-| configSortTags                 | true                               |                |
-| configStartingMode             | 'edit'                             |                |
-| configSwitchButtonTextInEdit   | 'Done'                             |                |
-| configSwitchButtonTextInView   | 'Edit'                             |                |
-| configTagSeperator             | ''                                 |                |
-| dataEntityTags                 | []                                 |                |
-| dataSystemTags                 | []                                 |                |
-| getLayoutHtml                  | defaultGetLayoutHtml               |                |
-| getTagHtml                     | defaultGetTagHtml                  |                |
-| flashFailure                   | defaultFlashFailure                |                |
-| flashWarning                   | defaultFlashWarning                |                |
-| flashSuccess                   | doNothing                          |                |
-| messageAddTagSuccess           | 'tag added'                        |                |
+| configShowAddButton            | true                               | show the add button, which will attempt to add a tag on clicking |
+| configShowSwitchButton         | true                               | show switch mode button, which switches between edit and view modes |
+| configSortTags                 | true                               | sort tags in tag tray on load and on each add |
+| configStartingMode             | 'edit'                             | which mode should we start in, view or edit? |
+| configSwitchButtonTextInEdit   | 'Done'                             | text label for switch mode button in edit mode |
+| configSwitchButtonTextInView   | 'Edit'                             | text label for switch mode button in view mode |
+| configTagSeperator             | ''                                 | separator text in betweeen |
+| dataEntityTags                 | []                                 | initial tags on the current entity |
+| dataSystemTags                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
+| getLayoutHtml                  | defaultGetLayoutHtml               | callback for returning html string for initial layout |
+| getTagHtml                     | defaultGetTagHtml                  | callback for returning html string for a tag. gets passed tag, mode ('edit' or 'view'), and settings object in that order |
+| flashFailure                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. |
+| flashWarning                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
+| flashSuccess                   | doNothing                          | callback that will be called on success message. gets passed the success message string.               |
+| messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          |                |
 | messageRemoveTagSuccess        | 'tag removed'                      |                |
 | postDrawEditTray               | doNothing                          |                |
