@@ -8,7 +8,7 @@ Tagtacular.js is an open source tag management library released under the Mozill
 
 ## Basic Concepts ##
 
-The 'entity' is the thing are adding tags to and removing tags from. Each instance of tagtacular is working with one entity, either implied or specified by configEntityId.
+The 'entity' is the thing are adding tags to and removing tags from. Each instance of tagtacular is working with one entity, either implied or specified by settings.entityId.
 
 ## Instantiate a Tagtacular Instance ##
 
@@ -37,7 +37,6 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 | configCaseInsensitive          | true                               | are tags case insensitive for the purposes of checking for a dupe and sorting? |
 | configDeleteSymbol             | 'X'                                | html for the thing to click for deleting a tag in edit mode |
 | configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
-| configEntityId               | null                            | the entity that this instance of tagtacular is manipulating tags for |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
 | configShowAddButton            | true                               | show the add button, which will attempt to add a tag on clicking |
@@ -49,6 +48,7 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 | configTagSeperator             | ''                                 | separator text in betweeen |
 | dataEntityTags                 | []                                 | initial tags on the current entity |
 | dataSystemTags                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
+| entityId               | null                            | the entity that this instance of tagtacular is manipulating tags for |
 | flashFailure                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. |
 | flashWarning                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
 | flashSuccess                   | doNothing                          | callback that will be called on success message. gets passed the success message string.               |
