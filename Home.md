@@ -6,6 +6,15 @@ Tagtacular.js is an open source tag management library released under the Mozill
 2. very flexible customization options using hooks and callbacks
 3. minimal requirements and minimal assumptions about your technology stack and architecture
 
+## Instantiate a Tagtacular Instance ##
+
+1. Make sure you're including jQuery, jQueryUI, and tagtacular.js, in that order.
+2. Create a <div> element in the part of your DOM that you want the Tagtacular instance to appear. Give it some class or id you can search on later. Also slap a 'tagtacular_basic' class on your div if you want the default styles.
+3. instantiate in javascript and store result, i.e "var tags1 = $('#mytagdiv').tagtacular({<options go here>}); Include whatever options you would like to specify (see Configuring Tagtacular below for docs on all available options).
+4. The tags1 variable can be used to get information or manipulate that tags instance, see Using Hooks section below.
+5. It's okay to have multiple Tagtacular instances on the same page.
+6. Take a look at the sample/index.html file in the distro for some useful examples.
+
 ## Configuring Tagtacular ##
 
 Tagtacular can be passed a configuration object on startup. Here are the options with their defaults:
