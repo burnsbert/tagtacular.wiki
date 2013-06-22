@@ -10,6 +10,8 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 
 | Setting                        | Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
+| commitAddTag                   | doNothing                          | callback to be called when a tag is successfully added, in many cases this should be an ajax call to actually add the tag on the backend |
+| commitRemoveTag                | doNothing                          | callback to be called when a tag is successfully removed, in many cases this should be an ajax call to actually remove the tag on the backend |
 | configAddOnSwitch              | true                               | If true  on switching from edit to view mode we attempt to add a tag if there is text in the input. |
 | configAddButtonText            | 'Add'                              |                |
 | configAllowedToEdit            | true                               |                |
@@ -30,8 +32,6 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 | configTagSeperator             | ''                                 |                |
 | dataEntityTags                 | []                                 |                |
 | dataSystemTags                 | []                                 |                |
-| commitAddTag                   | doNothing                          |                |
-| commitRemoveTag                | doNothing                          |                |
 | getLayoutHtml                  | defaultGetLayoutHtml               |                |
 | getTagHtml                     | defaultGetTagHtml                  |                |
 | flashFailure                   | defaultFlashFailure                |                |
