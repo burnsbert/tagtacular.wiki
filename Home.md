@@ -48,9 +48,9 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 
 | Setting                        | Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
-| getAddButtonHtml                  | defaultGetAddButtonHtml               | callback for returning html string for add button |
+| getAddButtonHtml                  | defaultGetAddButtonHtml               | callback for returning html string for add button. gets passed settings object. |
 | getLayoutHtml                  | defaultGetLayoutHtml               | callback for returning html string for initial layout |
-| getSwitchButtonHtml                  | defaultGetSwitchButtonHtml               | callback for returning html string for switch button |
+| getSwitchButtonHtml                  | defaultGetSwitchButtonHtml               | callback for returning html string for switch button. gets passed mode ('edit' or 'view' and settings object in that order |
 | getTagHtml                     | defaultGetTagHtml                  | callback for returning html string for a tag. gets passed tag, mode ('edit' or 'view'), and settings object in that order |
 | postDrawEditTray               | doNothing                          | callback that gets called after the edit tray is rendered, gets passed mode ('edit' or 'view') |
 | postDrawTagList                | doNothing                          | callback that gets called after the tag list is rendered, gets passed mode ('edit' or 'view') |
