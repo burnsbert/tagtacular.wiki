@@ -28,6 +28,8 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 
 ### Common Options ###
 
+The options in bold are the ones most important to knitting tagtacular into your web app.
+
 | Setting                        | Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
 | commitAddTag                   | doNothing                          | callback to be called when a tag is successfully added, in many cases this should be an ajax call to actually add the tag on the backend. this function will receive the tag as a string, followed by the entityId (or null if not set). |
