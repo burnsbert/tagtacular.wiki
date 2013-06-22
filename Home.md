@@ -46,6 +46,8 @@ Tagtacular can be passed a configuration object on startup. Here are the options
  
 ### Advanced Options ###
 
+For non-standard implementation flexibility. Avoid using these if they aren't necessary, because it is easy to break important functionality. Take a look at the default function in tagtacular.js that you plan to replace for some helpful context.
+
 | Setting                        | Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
 | getAddButtonHtml                  | defaultGetAddButtonHtml               | callback for returning html string for add button. gets passed settings object. |
