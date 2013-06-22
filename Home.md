@@ -27,8 +27,8 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 
 | Setting                        | Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
-| commitAddTag                   | doNothing                          | callback to be called when a tag is successfully added, in many cases this should be an ajax call to actually add the tag on the backend |
-| commitRemoveTag                | doNothing                          | callback to be called when a tag is successfully removed, in many cases this should be an ajax call to actually remove the tag on the backend |
+| commitAddTag                   | doNothing                          | callback to be called when a tag is successfully added, in many cases this should be an ajax call to actually add the tag on the backend. this function will receive the tag as a string, followed by the entityId (or null if not set). |
+| commitRemoveTag                | doNothing                          | callback to be called when a tag is successfully removed, in many cases this should be an ajax call to actually remove the tag on the backend. this function will receive the tag as a string, followed by the entityId (or null if not set). |
 | configAddOnSwitch              | true                               | If true  on switching from edit to view mode we attempt to add a tag if there is text in the input. |
 | configAddButtonText            | 'Add'                              | The text to be displayed in the add button |
 | configAllowedToEdit            | true                               | If false, we enforce view mode and prevent switching to edit mode (and hide the switch to edit mode botton) |
