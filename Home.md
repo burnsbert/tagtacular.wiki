@@ -32,8 +32,8 @@ The options in bold are the ones most important to knitting tagtacular into your
 
 | Setting                        | Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
-| commitAddTag                   | doNothing                          | callback to be called when a tag is successfully added, in many cases this should be an ajax call to actually add the tag on the backend. this function will receive the tag as a string, followed by the entityId (or null if not set). |
-| commitRemoveTag                | doNothing                          | callback to be called when a tag is successfully removed, in many cases this should be an ajax call to actually remove the tag on the backend. this function will receive the tag as a string, followed by the entityId (or null if not set). |
+| ** commitAddTag **                  | doNothing                          | callback to be called when a tag is successfully added, in many cases this should be an ajax call to actually add the tag on the backend. this function will receive the tag as a string, followed by the entityId (or null if not set). |
+| ** commitRemoveTag **               | doNothing                          | callback to be called when a tag is successfully removed, in many cases this should be an ajax call to actually remove the tag on the backend. this function will receive the tag as a string, followed by the entityId (or null if not set). |
 | configAddOnSwitch              | true                               | If true  on switching from edit to view mode we attempt to add a tag if there is text in the input. |
 | configAddButtonText            | 'Add'                              | The text to be displayed in the add button |
 | configAllowedToEdit            | true                               | If false, we enforce view mode and prevent switching to edit mode (and hide the switch to edit mode botton) |
@@ -51,17 +51,17 @@ The options in bold are the ones most important to knitting tagtacular into your
 | configSwitchButtonTextInEdit   | 'Done'                             | text label for switch mode button in edit mode |
 | configSwitchButtonTextInView   | 'Edit'                             | text label for switch mode button in view mode |
 | configTagSeperator             | ''                                 | separator text in betweeen |
-| dataEntityTags                 | []                                 | initial tags on the current entity |
-| dataSystemTags                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
-| entityId               | null                            | the entity that this instance of tagtacular is manipulating tags for |
-| flashFailure                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. |
-| flashWarning                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
-| flashSuccess                   | doNothing                          | callback that will be called on success message. gets passed the success message string.               |
+| ** dataEntityTags **                 | []                                 | initial tags on the current entity |
+| ** dataSystemTags **                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
+| ** entityId **               | null                            | the entity that this instance of tagtacular is manipulating tags for |
+| ** flashFailure **                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. |
+| ** flashWarning **                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
+| ** flashSuccess **                   | doNothing                          | callback that will be called on success message. gets passed the success message string.               |
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
 | messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
 | sort                           | caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
-| validate                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. |
+| ** validate **                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. |
  
 ### Advanced Options ###
 
