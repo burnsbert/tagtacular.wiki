@@ -38,11 +38,11 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 | flashWarning                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
 | flashSuccess                   | doNothing                          | callback that will be called on success message. gets passed the success message string.               |
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
-| messageAddTagAlreadyExists     | 'tag is already assigned'          |                |
-| messageRemoveTagSuccess        | 'tag removed'                      |                |
-| postDrawEditTray               | doNothing                          |                |
-| postDrawTagList                | doNothing                          |                |
-| postSwitchLayout               | doNothing                          |                |
-| sort                           | caseInsensitiveSort                |                |
-| validate                       | defaultValidate                    |                |
+| messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
+| messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
+| postDrawEditTray               | doNothing                          | callback that gets called after the edit tray is rendered, gets passed mode ('edit' or 'view') |
+| postDrawTagList                | doNothing                          | callback that gets called after the tag list is rendered, gets passed mode ('edit' or 'view') |
+| postSwitchLayout               | doNothing                          | callback that gets called after the the mode is switched, gets passed new mode ('edit' or 'view') |
+| sort                           | caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array. |
+| validate                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. |
  
