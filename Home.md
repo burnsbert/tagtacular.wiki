@@ -41,6 +41,7 @@ The options in bold are the ones that are probably the most important to knittin
 | configAutocompletePrune        | true                               | true signifies autocomplete should only show you system tags not yet on the entity, false means show all tags in autocomplete |
 | configCaseInsensitive          | true                               | are tags case insensitive for the purposes of checking for a dupe and sorting? |
 | configDeleteSymbol             | 'X'                                | html for the thing to click for deleting a tag in edit mode |
+| configDeleteLastOnEmptyKeys             | []                                | keycodes for keys that will remove the last tag when pressing it in an empty tag input field. empty by default (disabling this behavior). Setting this to [8] would emulate many popular tag systems by deleting on backspace. I'd recommend disabling sort if you enable this to avoid confusing behavior. |
 | configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
