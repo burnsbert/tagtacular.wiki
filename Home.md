@@ -45,7 +45,6 @@ The options in bold are the ones that are probably the most important to knittin
 | configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
-| configMode             | 'edit'                             | which mode should we start in, view or edit? |
 | configShowAddButton            | true                               | show the add button, which will attempt to add a tag on clicking |
 | configShowSwitchButton         | true                               | show switch mode button, which switches between edit and view modes |
 | configSortTags                 | true                               | sort tags in tag tray on load and on each add |
@@ -61,6 +60,7 @@ The options in bold are the ones that are probably the most important to knittin
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
 | messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
+| **mode**             | 'edit'                             | which mode should we start in, view or edit? |
 | sort                           | caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
 | **validate**                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. |
  
