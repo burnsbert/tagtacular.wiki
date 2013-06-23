@@ -51,8 +51,7 @@ The options in bold are the ones that are probably the most important to knittin
 | configSwitchButtonTextInEdit   | 'Done'                             | text label for switch mode button in edit mode |
 | configSwitchButtonTextInView   | 'Edit'                             | text label for switch mode button in view mode |
 | configTagSeperator             | ''                                 | separator text in betweeen |
-| **dataEntityTags**                 | []                                 | initial tags on the current entity |
-| **dataSystemTags**                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
+| **entityTags**                 | []                                 | initial tags on the current entity |
 | **entityId**               | null                            | the entity that this instance of tagtacular is manipulating tags for |
 | **flashFailure**                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. |
 | **flashWarning**                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
@@ -62,6 +61,7 @@ The options in bold are the ones that are probably the most important to knittin
 | messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
 | **mode**             | 'edit'                             | which mode should we start in, view or edit? |
 | sort                           | caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
+| **systemTags**                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
 | **validate**                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. |
  
 ### Advanced Options ###
@@ -88,7 +88,7 @@ After you initialize and display a tagtacular object with code like this: var my
 | myobj.getEntityId() | Returns the entityId for this instance, or null if none has been set |
 | myobj.getEntityTags() | Returns an array of strings: the list of tags on the entity |
 | myobj.getRemainingTags() | Returns an array of strings: the list of tags that are not currently assigned to the entity |
-| myobj.getState() | Returns an up to date settings object representing this instance of tagtacular's state. mode, dataEntityTags, and dataSystemTags will reflect the current state. |
+| myobj.getState() | Returns an up to date settings object representing this instance of tagtacular's state. mode, entityTags, and systemTags will reflect the current state. |
 | myobj.getSystemTags | Returns an array of strings: the list of all the tags that we know about, whether ot not they are assigned to the entity. |
 | myobj.removeTag(tagname) | removes the tag named tagname from the entity |
 | myobj.tagtacular(settings) | initialize or reinitialize tagtacular object, not recommended to run after the first time |
