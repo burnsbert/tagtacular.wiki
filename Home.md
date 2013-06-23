@@ -45,10 +45,10 @@ The options in bold are the ones that are probably the most important to knittin
 | configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
+| configMode             | 'edit'                             | which mode should we start in, view or edit? |
 | configShowAddButton            | true                               | show the add button, which will attempt to add a tag on clicking |
 | configShowSwitchButton         | true                               | show switch mode button, which switches between edit and view modes |
 | configSortTags                 | true                               | sort tags in tag tray on load and on each add |
-| configStartingMode             | 'edit'                             | which mode should we start in, view or edit? |
 | configSwitchButtonTextInEdit   | 'Done'                             | text label for switch mode button in edit mode |
 | configSwitchButtonTextInView   | 'Edit'                             | text label for switch mode button in view mode |
 | configTagSeperator             | ''                                 | separator text in betweeen |
