@@ -87,7 +87,7 @@ After you initialize and display a tagtacular object with code like this: var my
 | myobj.addTag(tagname) | Attempt to add tag with string tagname to the list of tags on the current entity |
 | myobj.getEntityTags() | Returns an array of strings: the list of tags on the entity |
 | myobj.getRemainingTags() | Returns an array of strings: the list of tags that are not currently assigned to the entity |
-| myobj.getState() | Returns an up to date settings object representing this instance of tagtacular's state. dataEntityTags and dataSystemTags will reflect the current state. |
+| myobj.getState() | Returns an up to date settings object representing this instance of tagtacular's state. configMode, dataEntityTags, and dataSystemTags will reflect the current state. |
 | myobj.getSystemTags | Returns an array of strings: the list of all the tags that we know about, whether ot not they are assigned to the entity. |
 | myobj.removeTag(tagname) | removes the tag named tagname from the entity |
 | myobj.tagtacular(settings) | initialize or reinitialize tagtacular object, not recommended to run after the first time |
