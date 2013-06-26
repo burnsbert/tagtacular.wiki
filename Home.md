@@ -92,3 +92,8 @@ After you initialize and display a tagtacular object with code like this: var my
 | myobj.getSystemTags | Returns an array of strings: the list of all the tags that we know about, whether ot not they are assigned to the entity. |
 | myobj.removeTag(tagname) | removes the tag named tagname from the entity |
 | myobj.tagtacular(settings) | initialize or reinitialize tagtacular object, not recommended to run after the first time |
+
+### Examples ####
+
+The Tagtacular Examples Page has several use cases with code:
+http://gototech.com/tagtacular/sample/
