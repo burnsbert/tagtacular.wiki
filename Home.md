@@ -96,4 +96,4 @@ After you initialize and display a tagtacular object with code like this: var my
 ## Examples ##
 
 The Tagtacular Examples Page has several use cases with code:
-http://gototech.com/tagtacular/sample/
+http://gototech.com/tagtacular
