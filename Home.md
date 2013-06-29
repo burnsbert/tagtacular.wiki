@@ -97,5 +97,5 @@ After you initialize and display a tagtacular object with code like this: var my
 
 ## Examples ##
 
-The Tagtacular Examples Page has several use cases with code:
+The Tagtacular Examples Page has several use cases with code. This will let you interact with some very different configurations of Tagtacular and see all of the configurations and code behind them. This is highly recommended for anyone new to Tagtacular.
 http://gototech.com/tagtacular
