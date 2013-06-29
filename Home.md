@@ -43,6 +43,7 @@ The options in bold are the ones that are probably the most important to knittin
 | configDeleteSymbol             | 'X'                                | html for the thing to click for deleting a tag in edit mode |
 | configDeleteLastOnEmptyKeys             | []                                | keycodes for keys that will remove the last tag when pressing it in an empty tag input field. empty by default (disabling this behavior). Setting this to [8] would emulate many popular tag systems by deleting on backspace. I'd recommend disabling sort if you enable this to avoid confusing behavior. |
 | configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
+| configFormatTagNamesOnInit | false                            | should the formatTagName callback be run on all entity and system tags on initialization? setting this to true will do nothing unless you also pass a formatTagName callback |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
 | configShowAddButton            | true                               | show the add button, which will attempt to add a tag on clicking |
@@ -56,6 +57,7 @@ The options in bold are the ones that are probably the most important to knittin
 | **flashFailure**                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. |
 | **flashWarning**                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
 | **flashSuccess**                   | doNothing                          | callback that will be called on success message. gets passed the success message string.               |
+| formatTagName                   | doNothing                          | takes a tag name string and returns a formatted tag name string on add (and also on initialization if configFormatTagNamesOnInit is true). you could use this to capitalize all the tags, for example.               |
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
 | messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
