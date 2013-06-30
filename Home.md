@@ -94,6 +94,8 @@ After you initialize and display a tagtacular object with code like this: var my
 | ------------------------------ | -------------- |
 | myobj.addTag(tagname) | Attempt to add tag with string tagname to the list of tags on the current entity |
 | myobj.getEntityId() | Returns the entityId for this instance, or null if none has been set |
+| myobj.flashFailure(message) | flash a failure message |
+| myobj.flashSuccess(message) | flash a success message |
 | myobj.getEntityTags() | Returns an array of strings: the list of tags on the entity |
 | myobj.getRemainingTags() | Returns an array of strings: the list of tags that are not currently assigned to the entity |
 | myobj.getState() | Returns an up to date settings object representing this instance of tagtacular's state. mode, entityTags, and systemTags will reflect the current state. |
