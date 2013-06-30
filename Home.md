@@ -48,6 +48,7 @@ The options in bold are the ones that are probably the most important to knittin
 | configFormatTagNamesOnInit | false                            | should the formatTagName callback be run on all entity and system tags on initialization? setting this to true will do nothing unless you also pass a formatTagName callback |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
+| configRenderFlashMessageSpan   | true                                 | Should we render the span for the default flash message solution? Only set to false if you've defined custom flashFailure and flashSuccess callbacks that don't depend on this element |
 | configShowAddButton            | true                               | show the add button, which will attempt to add a tag on clicking |
 | configShowSwitchButton         | true                               | show switch mode button, which switches between edit and view modes |
 | configSortTags                 | true                               | sort tags in tag tray on load and on each add |
