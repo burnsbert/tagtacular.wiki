@@ -57,19 +57,20 @@ The options in bold are the ones that are probably the most important to knittin
 | configTagSeperator             | ''                                 | separator text in betweeen |
 | **entityTags**                 | []                                 | initial tags on the current entity |
 | **entityId**               | null                            | the entity that this instance of tagtacular is manipulating tags for |
-| **flashFailure**                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. Tagtacular displays this to the right of the edit tray by default. |
-| **flashSuccess**                   | doNothing                          | callback that will be called on success message. gets passed the success message string. Tagtacular displays this to the right of the edit tray by default.               |
+| flashFailure                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. Tagtacular displays this to the right of the edit tray by default. |
+| flashSuccess                   | doNothing                          | callback that will be called on success message. gets passed the success message string. Tagtacular displays this to the right of the edit tray by default.               |
 | formatTagName                   | doNothing                          | takes a tag name string and returns a formatted tag name string on add (and also on initialization if configFormatTagNamesOnInit is true). you could use this to capitalize all the tags, for example.               |
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
 | messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
-| messageTagNameInvalid | 'invalid tag name: tag names can only include letters, numbers, underscores, hyphens, and spaces'                      | message to display on tag name validation fail not related to name length (usually illegal characters) |
+| **messageTagNameInvalid** | 'invalid tag name: tag names can only include letters, numbers, underscores, hyphens, and spaces'                      | message to display on tag name validation fail not related to name length (usually illegal characters) |
 | messageTagTooLong | 'tag name too long, maximum length of [configMaximumTagLength]'                      | message to display when a tag name fails validation because it is too long. [configMaximumTagLength] will be replaced with its value. |
 | messageTagTooShort | 'tag name too short, minimum length of [configMinimumTagLength]'                      | message to display when a tag name fails validation because it is too short. [configMinimumTagLength] will be replaced with its value. |
 | **mode**             | 'edit'                             | which mode should we start in, view or edit? |
 | sort                           | caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
 | **systemTags**                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
 | validate                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. gets passed the prospective tag name as a string, followed by the settings object. |
+| **validationPattern**                       | /^[0-9A-Za-z_\- ]+$/                    | This is the regular expression to validate prospective tag name against, mainly a test for illegal characters. By default, letters, numbers, hyphens, and underscores are allowed. |
  
 ### Advanced Options ###
 
