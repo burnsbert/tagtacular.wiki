@@ -63,10 +63,13 @@ The options in bold are the ones that are probably the most important to knittin
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
 | messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
+| messageTagNameInvalid | 'invalid tag name: tag names can only include letters, numbers, underscores, hyphens, and spaces'                      | message to display on tag name validation fail not related to name length (usually illegal characters) |
+| messageTagTooLong | 'tag name too long, maximum length of [configMaximumTagLength]'                      | message to display when a tag name fails validation because it is too long. [configMaximumTagLength] will be replaced with its value. |
+| messageTagTooShort | 'tag name too short, minimum length of [configMinimumTagLength]'                      | message to display when a tag name fails validation because it is too short. [configMinimumTagLength] will be replaced with its value. |
 | **mode**             | 'edit'                             | which mode should we start in, view or edit? |
 | sort                           | caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
 | **systemTags**                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
-| **validate**                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. gets passed the prospective tag name as a string, followed by the settings object. |
+| validate                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. gets passed the prospective tag name as a string, followed by the settings object. |
  
 ### Advanced Options ###
 
