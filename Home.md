@@ -6,7 +6,7 @@ Tagtacular.js is an open source tag management library released under the Mozill
 2. very flexible customization options using hooks and callbacks
 3. minimal requirements and minimal assumptions about your technology stack and architecture
 
-This page is the complete documentation for this library. You should also visit http://gototech.com/tagtacular/ for a demo and configuration examples.
+This page is the complete documentation for this library. You should also visit http://gototech.com/tagtacular for a demo and configuration examples.
 
 ## Basic Concepts ##
 
