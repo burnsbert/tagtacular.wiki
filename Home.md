@@ -57,9 +57,8 @@ The options in bold are the ones that are probably the most important to knittin
 | configTagSeperator             | ''                                 | separator text in betweeen |
 | **entityTags**                 | []                                 | initial tags on the current entity |
 | **entityId**               | null                            | the entity that this instance of tagtacular is manipulating tags for |
-| **flashFailure**                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. |
-| **flashWarning**                   | defaultFlashWarning                | callback that will be called on warning message. gets passed the warning message string.               |
-| **flashSuccess**                   | doNothing                          | callback that will be called on success message. gets passed the success message string.               |
+| **flashFailure**                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. Tagtacular displays this to the right of the edit tray by default. |
+| **flashSuccess**                   | doNothing                          | callback that will be called on success message. gets passed the success message string. Tagtacular displays this to the right of the edit tray by default.               |
 | formatTagName                   | doNothing                          | takes a tag name string and returns a formatted tag name string on add (and also on initialization if configFormatTagNamesOnInit is true). you could use this to capitalize all the tags, for example.               |
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
