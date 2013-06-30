@@ -43,6 +43,8 @@ The options in bold are the ones that are probably the most important to knittin
 | configDeleteSymbol             | 'X'                                | html for the thing to click for deleting a tag in edit mode |
 | configDeleteLastOnEmptyKeys             | []                                | keycodes for keys that will remove the last tag when pressing it in an empty tag input field. empty by default (disabling this behavior). Setting this to [8] would emulate many popular tag systems by deleting on backspace. I'd recommend disabling sort if you enable this to avoid confusing behavior. |
 | configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
+| configFlashFailureHideAfter | 5                            | If set, hide a flash failure message after this many seconds. If false, never hide. |
+| configFlashSuccessHideAfter | 5                            | If set, hide a flash success message after this many seconds. If false, never hide. |
 | configFormatTagNamesOnInit | false                            | should the formatTagName callback be run on all entity and system tags on initialization? setting this to true will do nothing unless you also pass a formatTagName callback |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
