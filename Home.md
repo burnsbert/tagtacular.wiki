@@ -36,7 +36,7 @@ The options in bold are the ones that are probably the most important to knittin
 | **commitRemoveTag**               | doNothing                          | The callback to be called when a tag is successfully removed, in most cases this should be an ajax call to actually remove the tag on the backend. This function will receive three parameters: tag name as a string, the entityId (or null if not set), and the settings object. |
 | configAddOnSwitch              | true                               | If true  on switching from edit to view mode we attempt to add a tag if there is text in the input. |
 | configAddButtonText            | 'Add'                              | The text to be displayed in the add button |
-| configAllowedToEdit            | true                               | If false, we enforce view mode and prevent switching to edit mode (and hide the switch to edit mode botton) |
+| **configAllowedToEdit**            | true                               | If false, we enforce view mode and prevent switching to edit mode (and hide the switch to edit mode botton) |
 | configAutocomplete             | true                               | does the tag input have an autocomplete? |
 | configAutocompletePrune        | true                               | true signifies autocomplete should only show you system tags not yet on the entity, false means show all tags in autocomplete |
 | configCaseInsensitive          | true                               | are tags case insensitive for the purposes of checking for a dupe and sorting? |
