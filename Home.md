@@ -49,8 +49,8 @@ The options in bold are the ones that are probably the most important to knittin
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
 | configRenderFlashMessageSpan   | true                                 | Should we render the span for the default flash message solution? Only set to false if you've defined custom flashFailure and flashSuccess callbacks that don't depend on this element |
-| configShowAddButton            | true                               | show the add button, which will attempt to add a tag on clicking |
-| configShowSwitchButton         | true                               | show switch mode button, which switches between edit and view modes |
+| **configShowAddButton**            | true                               | show the add button, which will attempt to add a tag on clicking |
+| **configShowSwitchButton**         | true                               | show switch mode button, which switches between edit and view modes |
 | configSortTags                 | true                               | sort tags in tag tray on load and on each add |
 | configSwitchButtonTextInEdit   | 'Done'                             | text label for switch mode button in edit mode |
 | configSwitchButtonTextInView   | 'Edit'                             | text label for switch mode button in view mode |
@@ -63,7 +63,7 @@ The options in bold are the ones that are probably the most important to knittin
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
 | messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
-| **messageTagNameInvalid** | 'invalid tag name: tag names can only include letters, numbers, underscores, hyphens, and spaces'                      | message to display on tag name validation fail not related to name length (usually illegal characters) |
+| **messageTagNameInvalid** | 'invalid tag name: tag names can only include letters, numbers, underscores, hyphens, and spaces'                      | This is the message to display on tag name validation fail not related to name length (usually illegal characters). The description should match what validationPattern actually enforces. |
 | messageTagTooLong | 'tag name too long, maximum length of [configMaximumTagLength]'                      | message to display when a tag name fails validation because it is too long. [configMaximumTagLength] will be replaced with its value. |
 | messageTagTooShort | 'tag name too short, minimum length of [configMinimumTagLength]'                      | message to display when a tag name fails validation because it is too short. [configMinimumTagLength] will be replaced with its value. |
 | **mode**             | 'edit'                             | which mode should we start in, view or edit? |
