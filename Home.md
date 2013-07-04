@@ -74,7 +74,6 @@ The options in bold are the ones that are probably the most important to knittin
 | **mode**             | 'edit'                             | which mode should we start in, view or edit? |
 | sort                           | caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
 | **systemTags**                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
-| validate                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. gets passed the prospective tag name as a string, followed by the settings object. |
 | **validationPattern**                       | /^[0-9A-Za-z_\- ]+$/                    | This is the regular expression to validate prospective tag name against, mainly a test for illegal characters. By default, letters, numbers, hyphens, and underscores are allowed. |
  
 ### Advanced Options ###
@@ -90,6 +89,7 @@ For non-standard implementation flexibility. Avoid using these if they aren't ne
 | postDrawEditTray               | doNothing                          | callback that gets called after the edit tray is rendered, gets passed mode ('edit' or 'view') |
 | postDrawTagList                | doNothing                          | callback that gets called after the tag list is rendered, gets passed mode ('edit' or 'view') |
 | postSwitchLayout               | doNothing                          | callback that gets called after the the mode is switched, gets passed new mode ('edit' or 'view') |
+| validate                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. gets passed the prospective tag name as a string, followed by the settings object. ValidationPattern should be used instead of this setting in most cases. Only use this for more advanced validation needs. |
 
 ## Using Hooks ##
 
