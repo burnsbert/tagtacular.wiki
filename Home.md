@@ -58,7 +58,7 @@ The options in bold are the ones that are probably the most important to knittin
 | configSortTags                 | true                               | sort tags in tag tray on load and on each add |
 | configSwitchButtonTextInEdit   | 'Done'                             | text label for switch mode button in edit mode |
 | configSwitchButtonTextInView   | 'Edit'                             | text label for switch mode button in view mode |
-| configTagSeperator             | ''                                 | separator text in betweeen |
+| configTagSeperator             | ''                                 | separator text in betweeen tags |
 | **entityTags**                 | []                                 | initial tags on the current entity |
 | **entityId**               | null                            | the entity that this instance of tagtacular is manipulating tags for |
 | flashFailure                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. Tagtacular displays this to the right of the edit tray by default. |
