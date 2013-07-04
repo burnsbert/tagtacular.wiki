@@ -45,12 +45,14 @@ The options in bold are the ones that are probably the most important to knittin
 | configDeleteSymbol             | 'X'                                | html for the thing to click for deleting a tag in edit mode |
 | configDeleteLastOnEmptyKeys             | []                                | keycodes for keys that will remove the last tag when pressing it in an empty tag input field. empty by default (disabling this behavior). Setting this to [8] would emulate many popular tag systems by deleting on backspace. I'd recommend disabling sort if you enable this to avoid confusing behavior. |
 | configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
+| **configEditTrayFirst**               | false                            | set to true to swap the order of the edit tray and tag tray |
 | configFlashFailureHideAfter | 5                            | If set, hide a flash failure message after this many seconds. If false, never hide. |
 | configFlashSuccessHideAfter | 5                            | If set, hide a flash success message after this many seconds. If false, never hide. |
 | configFormatTagNamesOnInit | false                            | should the formatTagName callback be run on all entity and system tags on initialization? setting this to true will do nothing unless you also pass a formatTagName callback |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
 | configRenderFlashMessageSpan   | true                                 | Should we render the span for the default flash message solution? Only set to false if you've defined custom flashFailure and flashSuccess callbacks that don't depend on this element |
+| configSelectBox                 | false                               | set to true to use a select box instead of an input or autocomplete |
 | **configShowAddButton**            | true                               | show the add button, which will attempt to add a tag on clicking |
 | **configShowSwitchButton**         | true                               | show switch mode button, which switches between edit and view modes |
 | configSortTags                 | true                               | sort tags in tag tray on load and on each add |
@@ -64,6 +66,7 @@ The options in bold are the ones that are probably the most important to knittin
 | formatTagName                   | doNothing                          | takes a tag name string and returns a formatted tag name string on add (and also on initialization if configFormatTagNamesOnInit is true). you could use this to capitalize all the tags, for example.               |
 | messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
 | messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
+| messageEmptySelectBoxFailure     | 'you must select a tag before adding it'          | in an instance of Tagtacular configured to use a select box, message to display when attempting to add with if no tag is selected (false to disable) |
 | messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
 | **messageTagNameInvalid** | 'invalid tag name: tag names can only include letters, numbers, underscores, hyphens, and spaces'                      | This is the message to display on tag name validation fail not related to name length (usually illegal characters). The description should match what validationPattern actually enforces. |
 | messageTagTooLong | 'tag name too long, maximum length of [configMaximumTagLength]'                      | message to display when a tag name fails validation because it is too long. [configMaximumTagLength] will be replaced with its value. |
