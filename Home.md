@@ -63,6 +63,7 @@ The options in bold are the ones that are probably the most important to knittin
 | configTagSeperator             | ''                                 | separator text in betweeen tags |
 | **entityTags**                 | []                                 | initial tags on the current entity |
 | **entityId**               | null                            | the entity that this instance of tagtacular is manipulating tags for |
+| entityType               | null                            | the entity type that this instance of tagtacular is manipulating tags for, use when entityId is not enough to uniquely identify your entity |
 | flashFailure                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. Tagtacular displays this to the right of the edit tray by default. |
 | flashSuccess                   | doNothing                          | callback that will be called on success message. gets passed the success message string. Tagtacular displays this to the right of the edit tray by default.               |
 | formatTagName                   | doNothing                          | takes a tag name string and returns a formatted tag name string on add (and also on initialization if configFormatTagNamesOnInit is true). you could use this to capitalize all the tags, for example.               |
@@ -101,6 +102,7 @@ After you initialize and display a tagtacular object with code like this: var my
 | ------------------------------ | -------------- |
 | myobj.addTag(tagname) | Attempt to add tag with string tagname to the list of tags on the current entity |
 | myobj.getEntityId() | Returns the entityId for this instance, or null if none has been set |
+| myobj.getEntityType() | Returns the entityType for this instance, or null if none has been set |
 | myobj.flashFailure(message) | flash a failure message |
 | myobj.flashSuccess(message) | flash a success message |
 | myobj.getEntityTags() | Returns an array of strings: the list of tags on the entity |
