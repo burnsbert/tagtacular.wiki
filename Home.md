@@ -55,6 +55,7 @@ The options in bold are the ones that are probably the most important to knittin
 | configFormatTagNamesOnInit | false                            | should the formatTagName callback be run on all entity and system tags on initialization? setting this to true will do nothing unless you also pass a formatTagName callback |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
+| configPlaceholderText         | false                                 | string of placeholder text for the input field or false for none |
 | configRenderFlashMessageSpan   | true                                 | Should we render the span for the default flash message solution? Only set to false if you've defined custom flashFailure and flashSuccess callbacks that don't depend on this element |
 | configSelectBox                 | false                               | set to true to use a select box instead of an input or autocomplete |
 | **configShowAddButton**            | true                               | show the add button, which will attempt to add a tag on clicking |
