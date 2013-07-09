@@ -1,6 +1,8 @@
 ## About Tagtacular ##
 
-Tagtacular is an open source jQuery plugin by Eric Burns for managing tags. It is released under the Mozilla Public License, Version 2.0 (very business friendly and similar to the MIT license).
+Tagtacular is an open source jQuery plugin by Eric Burns for managing tags. Starting with version 0.8.5 it is released under the MIT License, the same license jQuery and jQueryUI use. 
+
+Earlier versions of Tagtacular were released under the Mozilla Public License 2.0, but in order to simplify things I've switched to MIT. Since Tagtacular requires jQuery and jQueryUI which are licensed under MIT, I wanted to remove the burden of understanding and complying with a second license from prospective users.
 
 The goals of this project are that a tags management jQuery plugin should:
 
@@ -12,7 +14,7 @@ This page is the complete documentation for this plugin, documenting every setti
 
 If you're just getting started, visit http://gototech.com/tagtacular for a demo and configuration examples. That is your best jumping on point for using this plugin.
 
-This documentation is current for version 0.8.4.
+This documentation is current for version 0.8.5.
 
 ## Basic Concepts ##
 
