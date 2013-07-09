@@ -14,7 +14,7 @@ This page is the complete documentation for this plugin, documenting every setti
 
 If you're just getting started, visit http://gototech.com/tagtacular for a demo and configuration examples. That is your best jumping on point for using this plugin.
 
-This documentation is current for version 0.8.5.
+This documentation is current for version 0.8.6.
 
 ## Basic Concepts ##
 
