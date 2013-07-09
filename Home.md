@@ -12,6 +12,8 @@ This page is the complete documentation for this plugin, documenting every setti
 
 If you're just getting started, visit http://gototech.com/tagtacular for a demo and configuration examples. That is your best jumping on point for using this plugin.
 
+This documentation is current for version 0.8.4.
+
 ## Basic Concepts ##
 
 1. The 'entity' is the thing are adding tags to and removing tags from. Each instance of tagtacular is working with one entity, either implied or specified by settings.entityId.
