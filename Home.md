@@ -10,7 +10,7 @@ The goals of this project are that a tags management jQuery plugin should:
 2. have very flexible customization options
 3. have minimal requirements and assumptions beyond jQuery and jQueryUI
 
-This page is the complete documentation for this plugin, documenting every setting and function hook. 
+This page is the complete documentation for this plugin, documenting every setting and interface function. 
 
 If you're just getting started, visit http://gototech.com/tagtacular for a demo and configuration examples. That is your best jumping on point for using this plugin.
 
@@ -28,7 +28,7 @@ This documentation is current for version 0.8.6.
 1. Make sure you're including jQuery, jQueryUI, and tagtacular.js, in that order.
 2. Create a <div> element in the part of your DOM that you want the Tagtacular instance to appear. Give it some class or id you can search on later. Also slap a 'tagtacular_basic' class on your div if you want the default styles.
 3. instantiate in javascript and store result, i.e "var tags1 = $('#mytagdiv').tagtacular({<options go here>}); Include whatever options you would like to specify (see Configuring Tagtacular below for docs on all available options).
-4. The tags1 variable can be used to get information or manipulate that tags instance, see Using Hooks section below.
+4. The tags1 variable can be used to get information or manipulate that tags instance, see Using Interface Functions section below.
 5. It's okay to have multiple Tagtacular instances on the same page.
 6. Take a look at the sample/index.html file in the distro for some useful examples.
 
@@ -101,11 +101,11 @@ For non-standard implementation flexibility. Avoid using these if they aren't ne
 | postSwitchLayout               | doNothing                          | callback that gets called after the the mode is switched, gets passed new mode ('edit' or 'view') |
 | validate                       | defaultValidate                    | callback to determine whether a tag passed to it has a legal name. true on success, false or error string on failure. gets passed the prospective tag name as a string, followed by the settings object. ValidationPattern should be used instead of this setting in most cases. Only use this for more advanced validation needs. |
 
-## Using Hooks ##
+## Using Interface Functions ##
 
-After you initialize and display a tagtacular object with code like this: var myobj = $('#mytag").tagtacular(<options>);, the following functions are available on that tagtacular object.
+After you initialize and display a tagtacular object with code like this: var myobj = $('#mytag").tagtacular(<options>);, the following interface functions are available on that tagtacular object.
 
-| Hook                        | Description    |
+| Interface Function                        | Description    |
 | ------------------------------ | -------------- |
 | myobj.addTag(tagname) | Attempt to add tag with string tagname to the list of tags on the current entity |
 | myobj.getEntityId() | Returns the entityId for this instance, or null if none has been set |
