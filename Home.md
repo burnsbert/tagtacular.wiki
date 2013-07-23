@@ -119,6 +119,22 @@ After you initialize and display a tagtacular object with code like this: var my
 | myobj.removeTag(tagname) | removes the tag named tagname from the entity |
 | myobj.tagtacular(settings) | initialize or reinitialize tagtacular object, not recommended to run after the first time |
 
+## Styling ##
+
+Two example styles are included in the css currently: tagtacular_textlike and tagtacular_basic. These are both pretty basic at the moment - good enough for a starting point. tagtacular_basic supports multiple colors. Just put the class on the container div before initializing.
+
+<pre>
+&lt;div id="tagtacular_1" class="tagtacular_basic yellow"&gt;&lt;/div&gt;
+
+&lt;script type="text/javascript"&gt;
+	var tags1 = $('#tagtacular_1').tagtacular({
+             // config options go here
+	});
+&lt;/script&gt;
+</pre>
+
+I'm planning on doing some more work on the styles so people have some better out-of-the-box options. If CSS is your thing and you'd like to contribute to this project, let me know :-)
+
 ## Examples ##
 
 The Tagtacular Home Page has several examples with code. This will let you interact with some very different configurations of Tagtacular and see all of the configurations and code behind them. This is highly recommended for anyone new to Tagtacular.
