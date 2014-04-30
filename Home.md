@@ -57,6 +57,7 @@ The options in bold are the ones that are probably the most important to knittin
 | configFlashFailureHideAfter | 5                            | If set, hide a flash failure message after this many seconds. If false, never hide. |
 | configFlashSuccessHideAfter | 5                            | If set, hide a flash success message after this many seconds. If false, never hide. |
 | configFormatTagNamesOnInit | false                            | should the formatTagName callback be run on all entity and system tags on initialization? setting this to true will do nothing unless you also pass a formatTagName callback |
+| configLimitToExisting         | false                                  | can only add tags already in our system to the entity |
 | configMinimumTagLength         | 1                                  | minimum legal tag length |
 | configMaximumTagLength         | 32                                 | maximum legal tag length |
 | configPlaceholderText         | false                                 | string of placeholder text for the input field or false for none |
