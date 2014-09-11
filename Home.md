@@ -40,52 +40,52 @@ Tagtacular can be passed a configuration object on startup. Here are the options
 
 The options in bold are the ones that are probably the most important to knitting tagtacular into your web app.
 
-| Setting                        | Default                            | Description    |
+| Setting - Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
-| **commitAddTag**                  | doNothing                          | The callback to be called when a tag is successfully added, in most cases this should be an ajax call to actually add the tag on the backend. This function will receive three parameters: tag name as a string, the entityId (or null if not set), and the settings object. |
-| **commitRemoveTag**               | doNothing                          | The callback to be called when a tag is successfully removed, in most cases this should be an ajax call to actually remove the tag on the backend. This function will receive three parameters: tag name as a string, the entityId (or null if not set), and the settings object. |
-| configAddOnSwitch              | true                               | If true  on switching from edit to view mode we attempt to add a tag if there is text in the input. |
-| configAddButtonText            | 'Add'                              | The text to be displayed in the add button |
-| **configAllowedToEdit**            | true                               | If false, we enforce view mode and prevent switching to edit mode (and hide the switch to edit mode botton) |
-| configAutocomplete             | true                               | does the tag input have an autocomplete? |
-| configAutocompletePrune        | true                               | true signifies autocomplete should only show you system tags not yet on the entity, false means show all tags in autocomplete |
-| configCaseInsensitive          | true                               | are tags case insensitive for the purposes of checking for a dupe and sorting? |
-| configDeleteSymbol             | 'X'                                | html for the thing to click for deleting a tag in edit mode |
-| configDeleteLastOnEmptyKeys             | []                                | keycodes for keys that will remove the last tag when pressing it in an empty tag input field. empty by default (disabling this behavior). Setting this to [8] would emulate many popular tag systems by deleting on backspace. I'd recommend disabling sort if you enable this to avoid confusing behavior. |
-| configDelimiters               | [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
-| **configEditTrayFirst**               | false                            | set to true to swap the order of the edit tray and tag tray |
-| configFlashFailureHideAfter | 5                            | If set, hide a flash failure message after this many seconds. If false, never hide. |
-| configFlashSuccessHideAfter | 5                            | If set, hide a flash success message after this many seconds. If false, never hide. |
-| configFormatTagNamesOnInit | false                            | should the formatTagName callback be run on all entity and system tags on initialization? setting this to true will do nothing unless you also pass a formatTagName callback |
-| configLimitToExisting         | false                                  | can only add tags already in our system to the entity |
-| configMinimumTagLength         | 1                                  | minimum legal tag length |
-| configMaximumTagLength         | 32                                 | maximum legal tag length |
-| configPlaceholderText         | false                                 | string of placeholder text for the input field or false for none |
-| configRenderFlashMessageSpan   | true                                 | Should we render the span for the default flash message solution? Only set to false if you've defined custom flashFailure and flashSuccess callbacks that don't depend on this element |
-| configSelectBox                 | false                               | set to true to use a select box instead of an input or autocomplete |
-| **configShowAddButton**            | true                               | show the add button, which will attempt to add a tag on clicking |
-| **configShowSwitchButton**         | true                               | show switch mode button, which switches between edit and view modes |
-| configSortTags                 | true                               | sort tags in tag tray on load and on each add |
-| configSwitchButtonTextInEdit   | 'Done'                             | text label for switch mode button in edit mode |
-| configSwitchButtonTextInView   | 'Edit'                             | text label for switch mode button in view mode |
-| configTagSeperator             | ''                                 | separator text in betweeen tags |
-| **entityTags**                 | []                                 | initial tags on the current entity |
-| **entityId**               | null                            | the entity that this instance of tagtacular is manipulating tags for |
-| entityType               | null                            | the entity type that this instance of tagtacular is manipulating tags for, use when entityId is not enough to uniquely identify your entity |
-| flashFailure                   | defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. Tagtacular displays this to the right of the edit tray by default. |
-| flashSuccess                   | doNothing                          | callback that will be called on success message. gets passed the success message string. Tagtacular displays this to the right of the edit tray by default.               |
-| formatTagName                   | doNothing                          | takes a tag name string and returns a formatted tag name string on add (and also on initialization if configFormatTagNamesOnInit is true). you could use this to capitalize all the tags, for example.               |
-| messageAddTagSuccess           | 'tag added'                        | message on successfully adding a tag (false to disable) |
-| messageAddTagAlreadyExists     | 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
-| messageEmptySelectBoxFailure     | 'you must select a tag before adding it'          | in an instance of Tagtacular configured to use a select box, message to display when attempting to add with if no tag is selected (false to disable) |
-| messageRemoveTagSuccess        | 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
-| **messageTagNameInvalid** | 'invalid tag name: tag names can only include letters, numbers, underscores, hyphens, and spaces'                      | This is the message to display on tag name validation fail not related to name length (usually illegal characters). The description should match what validationPattern actually enforces. |
-| messageTagTooLong | 'tag name too long, maximum length of [configMaximumTagLength]'                      | message to display when a tag name fails validation because it is too long. [configMaximumTagLength] will be replaced with its value. |
-| messageTagTooShort | 'tag name too short, minimum length of [configMinimumTagLength]'                      | message to display when a tag name fails validation because it is too short. [configMinimumTagLength] will be replaced with its value. |
-| **mode**             | 'edit'                             | which mode should we start in, view or edit? |
-| sort                           | caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
-| **systemTags**                 | []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
-| **validationPattern**                       | /^[0-9A-Za-z_\- ]+$/                    | This is the regular expression to validate prospective tag name against, mainly a test for illegal characters. By default, letters, numbers, hyphens, and underscores are allowed. |
+| **commitAddTag** - doNothing                          | The callback to be called when a tag is successfully added, in most cases this should be an ajax call to actually add the tag on the backend. This function will receive three parameters: tag name as a string, the entityId (or null if not set), and the settings object. |
+| **commitRemoveTag** - doNothing                          | The callback to be called when a tag is successfully removed, in most cases this should be an ajax call to actually remove the tag on the backend. This function will receive three parameters: tag name as a string, the entityId (or null if not set), and the settings object. |
+| configAddOnSwitch - true                               | If true  on switching from edit to view mode we attempt to add a tag if there is text in the input. |
+| configAddButtonText - 'Add'                              | The text to be displayed in the add button |
+| **configAllowedToEdit** - true                               | If false, we enforce view mode and prevent switching to edit mode (and hide the switch to edit mode botton) |
+| configAutocomplete - true                               | does the tag input have an autocomplete? |
+| configAutocompletePrune - true                               | true signifies autocomplete should only show you system tags not yet on the entity, false means show all tags in autocomplete |
+| configCaseInsensitive - true                               | are tags case insensitive for the purposes of checking for a dupe and sorting? |
+| configDeleteSymbol - 'X'                                | html for the thing to click for deleting a tag in edit mode |
+| configDeleteLastOnEmptyKeys - []                                | keycodes for keys that will remove the last tag when pressing it in an empty tag input field. empty by default (disabling this behavior). Setting this to [8] would emulate many popular tag systems by deleting on backspace. I'd recommend disabling sort if you enable this to avoid confusing behavior. |
+| configDelimiters - [13 44]                            | key codes that will signify add tag, comma and enter keys by default |
+| **configEditTrayFirst** - false                            | set to true to swap the order of the edit tray and tag tray |
+| configFlashFailureHideAfter - 5                            | If set, hide a flash failure message after this many seconds. If false, never hide. |
+| configFlashSuccessHideAfter - 5                            | If set, hide a flash success message after this many seconds. If false, never hide. |
+| configFormatTagNamesOnInit - false                            | should the formatTagName callback be run on all entity and system tags on initialization? setting this to true will do nothing unless you also pass a formatTagName callback |
+| configLimitToExisting - false                                  | can only add tags already in our system to the entity |
+| configMinimumTagLength - 1                                  | minimum legal tag length |
+| configMaximumTagLength - 32                                 | maximum legal tag length |
+| configPlaceholderText - false                                 | string of placeholder text for the input field or false for none |
+| configRenderFlashMessageSpan - true                                 | Should we render the span for the default flash message solution? Only set to false if you've defined custom flashFailure and flashSuccess callbacks that don't depend on this element |
+| configSelectBox - false                               | set to true to use a select box instead of an input or autocomplete |
+| **configShowAddButton** - true                               | show the add button, which will attempt to add a tag on clicking |
+| **configShowSwitchButton** - true                               | show switch mode button, which switches between edit and view modes |
+| configSortTags - true                               | sort tags in tag tray on load and on each add |
+| configSwitchButtonTextInEdit - 'Done'                             | text label for switch mode button in edit mode |
+| configSwitchButtonTextInView - 'Edit'                             | text label for switch mode button in view mode |
+| configTagSeperator - ''                                 | separator text in betweeen tags |
+| **entityTags** - []                                 | initial tags on the current entity |
+| **entityId** - null                            | the entity that this instance of tagtacular is manipulating tags for |
+| entityType - null                            | the entity type that this instance of tagtacular is manipulating tags for, use when entityId is not enough to uniquely identify your entity |
+| flashFailure - defaultFlashFailure                | callback that will be called on failure message. gets passed the failure message string. Tagtacular displays this to the right of the edit tray by default. |
+| flashSuccess - doNothing                          | callback that will be called on success message. gets passed the success message string. Tagtacular displays this to the right of the edit tray by default.               |
+| formatTagName - doNothing                          | takes a tag name string and returns a formatted tag name string on add (and also on initialization if configFormatTagNamesOnInit is true). you could use this to capitalize all the tags, for example.               |
+| messageAddTagSuccess - 'tag added'                        | message on successfully adding a tag (false to disable) |
+| messageAddTagAlreadyExists - 'tag is already assigned'          | message to display on a failed attempt to add a tag because it was already on the entity (false to disable) |
+| messageEmptySelectBoxFailure - 'you must select a tag before adding it'          | in an instance of Tagtacular configured to use a select box, message to display when attempting to add with if no tag is selected (false to disable) |
+| messageRemoveTagSuccess - 'tag removed'                      | message to display on successful removal of a tag (false to disable) |
+| **messageTagNameInvalid** - 'invalid tag name: tag names can only include letters, numbers, underscores, hyphens, and spaces' - This is the message to display on tag name validation fail not related to name length (usually illegal characters). The description should match what validationPattern actually enforces. |
+| messageTagTooLong - 'tag name too long, maximum length of [configMaximumTagLength]'                      | message to display when a tag name fails validation because it is too long. [configMaximumTagLength] will be replaced with its value. |
+| messageTagTooShort - 'tag name too short, minimum length of [configMinimumTagLength]'                      | message to display when a tag name fails validation because it is too short. [configMinimumTagLength] will be replaced with its value. |
+| **mode** - 'edit'                             | which mode should we start in, view or edit? |
+| sort - caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
+| **systemTags** - []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
+| **validationPattern** - /^[0-9A-Za-z_\- ]+$/                    | This is the regular expression to validate prospective tag name against, mainly a test for illegal characters. By default, letters, numbers, hyphens, and underscores are allowed. |
  
 ### Advanced Options ###
 
