@@ -83,6 +83,7 @@ The options in bold are the ones that are probably the most important to knittin
 | messageTagTooLong - 'tag name too long, maximum length of [configMaximumTagLength]'                      | message to display when a tag name fails validation because it is too long. [configMaximumTagLength] will be replaced with its value. |
 | messageTagTooShort - 'tag name too short, minimum length of [configMinimumTagLength]'                      | message to display when a tag name fails validation because it is too short. [configMinimumTagLength] will be replaced with its value. |
 | **mode** - 'edit'                             | which mode should we start in, view or edit? |
+| remoteDataSource                | jQueryUI Autocompleter compatible source callback to determine autocomplete suggestions. Not yet supported with both configLimitToExisting=true and configShowAddButton=true (but either/or is fine) |
 | sort - caseInsensitiveSort                | callback to sort tags. gets passed an array of strings to sort, should return sorted array.|
 | **systemTags** - []                                 | initial tags in the system, we'll add any entity tags to this list by default if they aren't already in this list |
 | **validationPattern** - /^[0-9A-Za-z_\- ]+$/                    | This is the regular expression to validate prospective tag name against, mainly a test for illegal characters. By default, letters, numbers, hyphens, and underscores are allowed. |
