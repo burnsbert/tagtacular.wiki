@@ -43,7 +43,7 @@ The options in bold are the ones that are probably the most important to knittin
 
 | Setting - Default                            | Description    |
 | ------------------------------ | ---------------------------------- | -------------- |
-| **commitAddTag** - doNothing                          | The callback to be called when a tag is successfully added, in most cases this should be an ajax call to actually add the tag on the backend. This function will receive three parameters: tag name as a string, the entityId (or null if not set), and the settings object. |
+| commitAddTag - doNothing                          | The callback to be called when a tag is successfully added, in most cases this should be an ajax call to actually add the tag on the backend. This function will receive three parameters: tag name as a string, the entityId (or null if not set), and the settings object. |
 
  
 ### Advanced Options ###
